@@ -1,0 +1,160 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background-color: #faf6f6;
+  color: #fff;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: black;
+  position: sticky;
+  top: 0;
+}
+
+header h1 {
+  font-size: 1.8rem;
+}
+
+.navINHeader a {
+  color: grey;
+  text-decoration: none;
+  margin-left: 1rem;
+  transition: 0.3s;
+}
+
+.navINHeader a:hover {
+  color: white;
+}
+
+.main {
+  padding: 2rem;
+}
+
+.home {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 4rem;
+}
+
+.home img {
+  width: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.typewriter {
+  color: #020303;
+  font-weight: bold;
+}
+
+.contactRow {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.contactItem img {
+  width: 24px;
+  margin-right: 0.5rem;
+  vertical-align: middle;
+}
+
+.contactItem a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.skills, .projects, .education, .achievements {
+  margin-bottom: 3rem;
+  ;
+}
+
+.section-title {
+  font-size: 2rem;
+  color: black;
+  margin-bottom: 1rem;
+}
+
+.Skill-box {
+  margin-bottom: 1rem;
+}
+
+.LanguagesList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.LanguagesList div {
+  background-color: black;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+}
+
+.projectDisplay {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.projects{
+  color: black;
+}
+
+.projectItem img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 5px;
+  border: 2px solid #0e0e0f;
+}
+
+.projectItem h4 {
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table td {
+  padding: 1rem;
+  vertical-align: top;
+}
+
+table img {
+  width: 50px;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: black;
+  color: #fff;
+  margin-top: 2rem;
+}
+.textInHome{
+  color: black;
+}
+h2{
+  color: black;
+}
+.education{
+  color: black;
+}
+.achievements{
+  color: black;
+}
